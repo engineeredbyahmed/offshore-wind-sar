@@ -1,3 +1,7 @@
+| Radar signatures | Wind and power |
+|:---:|:---:|
+| [![Seagreen and Moray West radar signatures](https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/Offshore-Wind-Radar.png)](https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/Offshore-Wind-Radar.png) | [![Wind speed and net power generation](https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/Offshore-Wind-Power.png)](https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/Offshore-Wind-Power.png) |
+
 # Offshore wind turbine status from Sentinel-1 radar
 
 Can a satellite snapshot tell us which offshore turbines are spinning? I trained a classifier on Seagreen in Scotland and tested whether it could recognize the same radar signatures at a second wind farm, Moray West.
